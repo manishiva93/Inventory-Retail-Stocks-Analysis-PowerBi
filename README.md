@@ -1,4 +1,7 @@
 📊 Inventory-Retail-Stocks-Analysis-PowerBi and Analysis period: 08 Oct 2024 – 08 Oct 2026
+## Retail Sales Analysis Project
+
+[Click here to view my Retail Sales Analysis Project](https://github.com/manishiva93/Inventory-Retail-Stocks-Analysis-PowerBi)
 
 Tools: Power BI | Excel | DAX | Power Query | Data Modeling
 Domain: Retail Sales | Inventory Retail Stocks Analysis
